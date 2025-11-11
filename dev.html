@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Block Network — Dev Apply</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+<header class="topbar">
+  <div class="brand" id="brand">
+    <img src="assets/bn-logo.svg" alt="BN Network" class="bnlogo">
+    <div class="title">
+      <h1>BN Network</h1>
+      <p class="slogan">BN — Build. Buy. Battle.</p>
+    </div>
+  </div>
+  <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="credits.html">Credits</a>
+    <a href="dev.html">Dev Apply</a>
+    <a href="contact.html">Contact</a>
+    <a class="owner-link" href="owner.html">Owner Panel</a>
+    <button id="navToggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+</header>
+
+  <main class="container">
+    <section>
+      <h3>Developer / Staff Application</h3>
+      <form id="devForm" class="form">
+        <label>In-game name / Discord Tag<input name="name" required /></label>
+        <label>Role applying for<select name="role" required>
+          <option>Developer</option><option>Plugin Author</option><option>Moderator</option><option>Builder</option>
+        </select></label>
+        <label>Experience<textarea name="experience" rows="4" required></textarea></label>
+        <div class="form-row">
+          <button class="btn primary" type="submit">Submit Application</button>
+          <button class="btn" type="button" id="downloadJson">Download a copy</button>
+        </div>
+        <p id="devMsg" class="muted"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="dist/scripts.js"></script>
+</body>
+</html>

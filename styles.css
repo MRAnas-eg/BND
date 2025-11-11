@@ -1,0 +1,31 @@
+/* styles.css - Block Network multi-page */
+:root{
+  --bg:#0b0f12;
+  --panel:#0f1720;
+  --accent:#6bd36b;
+  --muted:#9aa6b2;
+  --card:#11161b;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:monospace, 'Courier New', monospace;background:linear-gradient(180deg,#071017 0%, #071217 100%);color:#e6f2ec}
+a{color:var(--accent);text-decoration:none}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-bottom:1px solid rgba(255,255,255,0.03)}
+.brand{display:flex;align-items:center;gap:12px;cursor:pointer}
+.bnlogo{width:44px;height:44px}
+.title h1{margin:0;font-size:18px;letter-spacing:1px}
+.slogan{margin:0;font-size:11px;color:var(--muted)}
+.nav{display:flex;gap:10px;align-items:center}
+.nav a{padding:6px 10px;border-radius:6px;background:transparent;border:1px solid transparent;cursor:pointer}
+.btn{display:inline-block;padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);cursor:pointer}
+.btn.primary{background:linear-gradient(180deg,#2ec04b,#18a43a);color:#04260b;font-weight:700;border:0}
+.container{max-width:1100px;margin:24px auto;padding:0 18px}
+.hero{padding:18px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.panel{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.card{background:var(--card);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);box-shadow:0 8px 20px rgba(0,0,0,0.5)}
+.form{display:grid;gap:10px;max-width:680px}
+.form input,.form textarea,.form select{padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit}
+.muted{color:var(--muted);font-size:13px}
+.footer{margin-top:18px;text-align:center;color:var(--muted);padding:14px 0;font-size:13px}
+@media (max-width:760px){ .nav a{display:none} #navToggle{display:inline-block} .nav.open a{display:inline-block} }

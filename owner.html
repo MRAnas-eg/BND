@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Block Network — Owner Panel</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+<header class="topbar">
+  <div class="brand" id="brand">
+    <img src="assets/bn-logo.svg" alt="BN Network" class="bnlogo">
+    <div class="title">
+      <h1>BN Network</h1>
+      <p class="slogan">BN — Build. Buy. Battle.</p>
+    </div>
+  </div>
+  <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="credits.html">Credits</a>
+    <a href="dev.html">Dev Apply</a>
+    <a href="contact.html">Contact</a>
+    <a class="owner-link" href="owner.html">Owner Panel</a>
+    <button id="navToggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+</header>
+
+  <main class="container">
+    <section>
+      <h3>Owner — Shop Manager</h3>
+      <div id="ownerLoginBlock">
+        <label>Enter owner password<input id="ownerPass" type="password" placeholder="password" /></label>
+        <div class="form-row">
+          <button class="btn primary" id="ownerLoginBtn">Unlock</button>
+        </div>
+        <p id="ownerMsg" class="muted"></p>
+      </div>
+
+      <div id="ownerPanelBlock" style="display:none">
+        <div class="panel-row">
+          <div>
+            <label>Shop payment mode</label>
+            <select id="paymentMode">
+              <option value="credits">Credits (in-game)</option>
+              <option value="real">Real Money</option>
+            </select>
+          </div>
+          <div>
+            <label>Receiver Username</label>
+            <input id="receiverInput" placeholder="in-game name or account" />
+          </div>
+        </div>
+
+        <hr/>
+
+        <h4>Existing Items</h4>
+        <div id="adminList" class="admin-list"></div>
+
+        <h4 style="margin-top:12px">Add / Edit Item</h4>
+        <form id="adminForm" class="form">
+          <label>Name<input name="name" required /></label>
+          <label>Price<input name="price" required /></label>
+          <label>Perks (comma separated)<input name="perks" required /></label>
+          <div class="form-row">
+            <button class="btn primary" type="submit">Save Item</button>
+            <button class="btn" type="button" id="adminClear">Clear</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="dist/scripts.js"></script>
+</body>
+</html>

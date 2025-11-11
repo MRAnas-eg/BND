@@ -1,0 +1,1 @@
+Multi-page Block Network site with TypeScript source (src/main.ts) and compiled JS in dist/scripts.js. Owner password: roundowner10@

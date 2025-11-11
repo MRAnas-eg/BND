@@ -1,0 +1,28 @@
+{
+  "server": {
+    "ip": "play.block-network.example",
+    "port": "19132"
+  },
+  "payment": "credits",
+  "receiver": "Not set",
+  "items": [
+    {
+      "id": "r1",
+      "name": "Member",
+      "price": "$2",
+      "perks": [
+        "Custom chat color",
+        "Small tag"
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "VIP",
+      "price": "$5",
+      "perks": [
+        "Priority queue",
+        "Extra cosmetics"
+      ]
+    }
+  ]
+}
